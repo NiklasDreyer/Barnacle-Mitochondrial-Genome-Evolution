@@ -8,7 +8,8 @@ Short description
 -----------------
 Reproducible pipeline to assemble, annotate, and analyze mitochondrial genomes of Thecostraca (barnacles). Includes scripts to QC/trim reads, assemble contigs, identify mitochondrial contigs, annotate mitogenomes (MitoZ / MITOS), build reference databases, create per-gene alignments, and infer phylogenies with IQ-TREE2. Downstream comparative and per-gene rate/saturation analyses are implemented in R.
 
-This repository is associated with the article "Mitochondrial genome evolution and rearrangements in barnacles (Crustacea: Thecostraca) revealed by sampling of enigmatic lineages" by Dreyer et al. (under review). 
+This repository is associated with the article "Mitochondrial genome evolution and rearrangements in barnacles (Crustacea: Thecostraca) revealed by sampling of enigmatic lineages" by Dreyer et al. (2026) 'Evolution of the mitochondrial genome and rearrangements in barnacles (Crustacea: Thecostraca) revealed by sampling of enigmatic lineages', DOI: 10.1093/jcbiol/ruag083.
+The mitogenome sequence and all files associated with MITOS2 annotation are included above.
 
 Key goals:
 - Generate circularized mitogenomes from Illumina paired-end reads.
