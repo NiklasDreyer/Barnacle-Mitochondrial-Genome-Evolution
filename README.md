@@ -63,6 +63,9 @@ Short example (local test)
   bash scripts/slurm/08_gblocks_trim.sh
   sbatch scripts/slurm/09_concat_iqtree.sh
   ```
+  
+<img width="2478" height="1826" alt="image" src="https://github.com/user-attachments/assets/df3bb287-7a14-4f7d-89bc-e67e654656c7" />
+
 
 Expanded details / notes
 - Trimming: Trimmomatic settings are in `config.yaml`. Make sure `TruSeq3-PE.fa` adapter file path is correct on your system or cluster.
